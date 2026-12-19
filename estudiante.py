@@ -1,7 +1,5 @@
 """
 Tarea Semana 2 - Programación Orientada a Objetos
-Universidad Estatal Amazónica (UEA)
-Estudiante: Lorena Paola Quezada [Apellido]
 
 Programa que representa un objeto del mundo real (un estudiante)
 mediante el uso de una clase en Python.
@@ -39,7 +37,7 @@ class Estudiante:
 # Programa principal: creación y uso de objetos
 if __name__ == "__main__":
     # Objeto 1
-    estudiante1 = Estudiante("Lorena Quezada", "Tecnologías de la Información", 1, 8.5)
+    estudiante1 = Estudiante("Ana Torres", "Tecnologías de la Información", 1, 8.5)
 
     # Objeto 2
     estudiante2 = Estudiante("Carlos Mora", "Tecnologías de la Información", 1, 6.5)
