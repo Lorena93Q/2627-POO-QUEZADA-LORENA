@@ -1,8 +1,5 @@
 # Tarea Semana 3: Programación Tradicional vs. Programación Orientada a Objetos en Python
 
-**Estudiante:** Lorena Paola Quezada [Apellido]
-**Asignatura:** Programación Orientada a Objetos
-
 ## Descripción de los programas
 
 Se desarrolló un pequeño sistema de gestión de mascotas con dos enfoques distintos. Ambos programas resuelven el mismo problema: registrar y mostrar la información básica de una mascota (nombre, especie y edad).
