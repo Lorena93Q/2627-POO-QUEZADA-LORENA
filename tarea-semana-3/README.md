@@ -1,6 +1,6 @@
 # Tarea Semana 3: Programación Tradicional vs. Programación Orientada a Objetos en Python
 
-**Estudiante:** Lorena Paola Quezada [Apellido]
+**Estudiante:** Lorena Paola Quezada Narvaez
 **Asignatura:** Programación Orientada a Objetos
 
 ## Descripción de los programas
